@@ -1,5 +1,12 @@
 ## Sumeru Neue
 
+### v0.007
+
+Added these letters:
+```
+J W Z
+```
+
 ### v0.006
 
 Added the letter `U`.
