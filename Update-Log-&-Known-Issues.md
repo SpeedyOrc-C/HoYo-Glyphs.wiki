@@ -1,3 +1,12 @@
+## Deshret Neue
+
+### v1.001
+
+Adjusted the shape of these letters:
+```
+E O X Y Z
+```
+
 ## Sumeru Neue
 
 ### v0.007
