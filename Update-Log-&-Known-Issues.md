@@ -20,7 +20,7 @@ J W Z
 
 Added the letter `U`.
 
-Slightly changed the shape of letter `A`.
+Slightly changed the shape of the letter `A`.
 
 ### v0.004
 
@@ -66,7 +66,7 @@ Numbers currently appear in these 2 cases:
    6 seconds without making a Geo attack. When the number of stacks
    changes, a yellow number written in Common script is shown on them.
 
-2. When **Yanfei** performs normal attack, she gets a Scarlet Seal.
+2. When **Yanfei** performs a normal attack, she gets a Scarlet Seal.
    The maximum stack is 3 (4 if she got 6 constellations), and she loses all
    Scarlet Seals on a charged attack. Later, a scarlet number written in Common
    script is shown on her, indicating the number of Scarlet Seals consumed.
@@ -75,7 +75,7 @@ Numbers currently appear in these 2 cases:
 
 ### v0.002
 
-The 2<sup>nd</sup> test is over, and clarity of all letters are now higher.
+The 2<sup>nd</sup> test is over, and the clarity of all letters is now higher.
 
 ### v0.001
 
@@ -90,7 +90,7 @@ The 1<sup>st</sup> test is in progress.
 
 Another set of letters appeared, but I have no idea about where are they used.
 
-The other one resembles the upside-down Latin letters, and they looks more
+The other one resembles the upside-down Latin letters, and they look more
 cubic than the first set. 
 
 Added these letters to Variant A:
@@ -113,7 +113,7 @@ horizontal strokes.
 
 ### v0.001
 
-Currently, there is no any public test available but the game is being promoted.
+Currently, there is no public test available but the game is being promoted.
 
 ## Khaenri'ah Neue
 
@@ -122,6 +122,10 @@ Currently, there is no any public test available but the game is being promoted.
 Added the Chasm's variant. 
 
 ## Inazuma Neue
+
+### v1.000
+
+Added the fuzzy letter `P`. Now we got a complete alphabet. 
 
 ### v0.006
 
@@ -141,10 +145,10 @@ Added the fuzzy letter `X`.
 
 Added the letter `Q`.
 
-Reduced the size of letter `D` and `U`.
+Reduced the size of letters `D` and `U`.
 
-According to the strokes of glyph, left and right kerning of all letters were
-adjusted, so that the glyphs with vertical stroke are closer to the character
+According to the strokes of the glyph, the left and right kerning of all letters were
+adjusted, so that the glyphs with vertical strokes are closer to the character
 to the left. 
 
 ### v0.003
@@ -161,7 +165,7 @@ A E I K N O S T
 
 Added the letter `J`, and now the letter `L` is in its right place.
 
-Letter `H` and `N` are now more condensed. 
+Letters `H` and `N` are now more condensed. 
 
 ### v0.001
 
@@ -178,5 +182,5 @@ Some letters are not yet implemented. These letters are:
 P Q V X
 ```
 
-I accidentally assign the shape of letter `L` to letter `J`, please update
+I accidentally assign the shape of the letter `L` to the letter `J`. Please update
 the font as soon as possible.
