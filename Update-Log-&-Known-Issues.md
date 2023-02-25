@@ -1,5 +1,12 @@
 ## Deshret Neue
 
+### v1.002
+
+Adjusted the shape of these letters:
+```
+P S
+```
+
 ### v1.001
 
 Adjusted the shape of these letters:
@@ -73,6 +80,17 @@ Numbers currently appear in these 2 cases:
    
 ## Star Rail Neue
 
+### v0.100
+
+The 3<sup>rd</sup> test is underway.
+
+Now it comes in 3 different weights (thin, regular, and bold).
+
+Added these letters:
+```
+L q w x Z z
+```
+
 ### v0.002
 
 The 2<sup>nd</sup> test is over, and the clarity of all letters is now higher.
@@ -86,7 +104,7 @@ the 2<sup>nd</sup> test is in progress.
 
 ### v0.003
 
-The 1<sup>st</sup> test is in progress.
+The 1<sup>st</sup> test is underway.
 
 Another set of letters appeared, but I have no idea about where are they used.
 
@@ -182,5 +200,5 @@ Some letters are not yet implemented. These letters are:
 P Q V X
 ```
 
-I accidentally assign the shape of the letter `L` to the letter `J`. Please update
+I accidentally assign the letter `L` shape to the letter `J`. Please update
 the font as soon as possible.
