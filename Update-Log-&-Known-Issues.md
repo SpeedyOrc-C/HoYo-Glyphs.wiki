@@ -80,6 +80,12 @@ Numbers currently appear in these 2 cases:
    
 ## Star Rail Neue
 
+### v0.101
+
+Fix an issue where all overlapped parts of the strokes disappear in Windows
+under specific font size no matter which software it is used (e.g. Chrome and 
+Microsoft 365).
+
 ### v0.100
 
 The 3<sup>rd</sup> test is underway.
