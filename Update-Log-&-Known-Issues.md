@@ -77,8 +77,25 @@ Numbers currently appear in these 2 cases:
    The maximum stack is 3 (4 if she got 6 constellations), and she loses all
    Scarlet Seals on a charged attack. Later, a scarlet number written in Common
    script is shown on her, indicating the number of Scarlet Seals consumed.
-   
+
+## Luofu Neue
+
+### v0.100
+
+Further split the weight into 5 (ExtraLight, Light, Regular, SemiBold and Bold).
+
 ## Star Rail Neue
+
+### v0.200
+
+Added letter `X`.
+
+Improve the these letters' shape:
+```
+B J L U
+```
+
+Further split the weight into 5 (ExtraLight, Light, Regular, SemiBold and Bold).
 
 ### v0.101
 
@@ -171,9 +188,9 @@ Added the letter `Q`.
 
 Reduced the size of letters `D` and `U`.
 
-According to the strokes of the glyph, the left and right kerning of all letters were
-adjusted, so that the glyphs with vertical strokes are closer to the character
-to the left. 
+According to the strokes of the glyph, the left and right kerning of all letters
+were adjusted, so that the glyphs with vertical strokes are closer to the
+character to the left. 
 
 ### v0.003
 
