@@ -86,6 +86,14 @@ Further split the weight into 5 (ExtraLight, Light, Regular, SemiBold and Bold).
 
 ## Star Rail Neue
 
+### v1.100
+
+Added letter `j` and `Q`.
+
+Adjust all characters' kerning.
+
+Fix an issue where some characters' serifs may be in a wrong position.
+
 ### v0.200
 
 Added letter `X`.
