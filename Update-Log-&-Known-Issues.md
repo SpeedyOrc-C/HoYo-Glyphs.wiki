@@ -35,14 +35,14 @@ Fix the absence of glyph when typing `g`. Update recommend to all users.
 
 ### v0.003
 
-Fix many letters' kerning. Update recommended to all users. 
+Fix many letters' kerning. Update recommended to all users.
 
 ### v0.002
 
 Added the letter `G`.
 
 Fixed the disappearance of strokes' intersection of letters `H` and `L`
-in some applications. 
+in some applications.
 
 ### v0.001
 
@@ -108,7 +108,7 @@ Further split the weight into 5 (ExtraLight, Light, Regular, SemiBold and Bold).
 ### v0.101
 
 Fix an issue where all overlapped parts of the strokes disappear in Windows
-under specific font size no matter which software it is used (e.g. Chrome and 
+under specific font size no matter which software it is used (e.g. Chrome and
 Microsoft 365).
 
 ### v0.100
@@ -129,7 +129,30 @@ The 2<sup>nd</sup> test is over, and the clarity of all letters is now higher.
 ### v0.001
 
 Currently, the game has finished its 1<sup>st</sup> test,
-the 2<sup>nd</sup> test is in progress. 
+the 2<sup>nd</sup> test is in progress.
+
+## ZZZ System
+
+Used to be "ZZZ Neue - Variant A". Since this font appears in game's UI,
+one calls it System.
+
+Added these letters:
+```
+Q Y Z
+```
+
+Adjusted these letters according to the public beta:
+```
+D O
+```
+
+Variant C has been discovered.
+
+## ZZZ A
+
+### v1.000
+
+Used to be "ZZZ Neue - Variant". Refined the strokes.
 
 ## ZZZ Neue
 
@@ -140,7 +163,7 @@ The 1<sup>st</sup> test is underway.
 Another set of letters appeared, but I have no idea about where are they used.
 
 The other one resembles the upside-down Latin letters, and they look more
-cubic than the first set. 
+cubic than the first set.
 
 Added these letters to Variant A:
 ```
@@ -168,13 +191,13 @@ Currently, there is no public test available but the game is being promoted.
 
 ### v2.0.0
 
-Added the Chasm's variant. 
+Added the Chasm's variant.
 
 ## Inazuma Neue
 
 ### v1.000
 
-Added the fuzzy letter `P`. Now we got a complete alphabet. 
+Added the fuzzy letter `P`. Now we got a complete alphabet.
 
 ### v0.006
 
@@ -198,11 +221,11 @@ Reduced the size of letters `D` and `U`.
 
 According to the strokes of the glyph, the left and right kerning of all letters
 were adjusted, so that the glyphs with vertical strokes are closer to the
-character to the left. 
+character to the left.
 
 ### v0.003
 
-Added the letter `V`. 
+Added the letter `V`.
 
 These letters are now more condensed:
 
@@ -214,7 +237,7 @@ A E I K N O S T
 
 Added the letter `J`, and now the letter `L` is in its right place.
 
-Letters `H` and `N` are now more condensed. 
+Letters `H` and `N` are now more condensed.
 
 ### v0.001
 
