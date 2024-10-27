@@ -1,3 +1,9 @@
+## Font Ainee
+
+### v2.000
+
+Added Fontaine numerals.
+
 ## Deshret Inscription
 
 ### v1.002

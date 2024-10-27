@@ -1,3 +1,3 @@
-# 欢迎来到 Hoyo-Glyphs Wiki！
+# 欢迎来到 HoYo-Glyphs Wiki！
 
-# Welcome to the Hoyo-Glyphs Wiki!
+# Welcome to the HoYo-Glyphs Wiki!
