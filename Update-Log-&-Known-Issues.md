@@ -1,4 +1,4 @@
-## Deshret Neue
+## Deshret Inscription
 
 ### v1.002
 
@@ -14,7 +14,7 @@ Adjusted the shape of these letters:
 E O X Y Z
 ```
 
-## Sumeru Neue
+## Sumeru Scribe
 
 ### v0.007
 
@@ -51,7 +51,7 @@ These letters are not completed:
 G J U W X Z
 ```
 
-## Teyvat Neue
+## Teyvat Black
 
 ### v1.002
 
@@ -78,7 +78,7 @@ Numbers currently appear in these 2 cases:
    Scarlet Seals on a charged attack. Later, a scarlet number written in Common
    script is shown on her, indicating the number of Scarlet Seals consumed.
 
-## Luofu Neue
+## Xianzhou Seal
 
 ### v0.100
 
@@ -187,13 +187,13 @@ horizontal strokes.
 
 Currently, there is no public test available but the game is being promoted.
 
-## Khaenri'ah Neue
+## Khaenri'ah Sun
 
 ### v2.0.0
 
 Added the Chasm's variant.
 
-## Inazuma Neue
+## Inazuma Brush
 
 ### v1.000
 
